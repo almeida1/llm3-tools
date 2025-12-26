@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+C:\temp\projeto-java\llm3-tools\.metadata\.plugins\org.eclipse.jdt.core
+732800693.index
